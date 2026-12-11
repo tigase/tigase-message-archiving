@@ -1,0 +1,9 @@
+= Tigase Message Archiving 3.2.0 Release Notes
+:author: Wojciech Kapcia
+:date: 2022-02-08
+
+* Fixed `Incorrect datetime value: '1969-12-31 23:59:59.999' for column '_from'` #mam-78
+* Improved exception handling in MySQL transactions #mam-79
+* Added support for XEP-0227: Portable Import/Export Format #81
+* Added support for MAM export batch size #81
+

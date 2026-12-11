@@ -1,0 +1,12 @@
+= Tigase Message Archiving 3.3.0 Release Notes
+:author: Wojciech Kapcia
+:date: 2022-02-08
+
+* Added ad-hoc command for discovery and configuration of retention of messages #82
+* Fix MAM VhostExtention retention configuration; #tigase/_server/tigase-message-archiving#82
+* Add option to configure MAM retention in hours in addition to days; atom#38
+* Rework adhoc to retrieve MAM retention - move the unit to dedicated field ; atom#38
+* Improved performance of SQL queries to fetch MAM data #84
+* Improving indexes used by MAM retrieval #84
+* Fixed issue with PSQL schema (dropping index) #83
+* Improve log indicating enabling auto-removal of expired messages
